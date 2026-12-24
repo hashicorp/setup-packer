@@ -30,7 +30,7 @@
     "typescript": "^7.0.2"
   },
   "overrides": {
-    "axios": "^1.20.0",
+    "axios": "^1.23.0",
     "undici": "6.29.1"
   }
 }
